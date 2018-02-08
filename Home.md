@@ -1,5 +1,8 @@
 Please find the supported ERC20 tokens which can be used as collateral for ETHLend loans below.
 
+If you have either received tokens after a loan completion or default, you will need to manually add the contract address to Metamask to view your token balance. To add a token see ![here] (https://medium.com/hellogold/adding-tokens-to-metamask-60b2fedd5bd9). To send the tokens to another wallet see ![here](https://myetherwallet.github.io/knowledge-base/send/how-to-send-transaction.html)
+
+
 | Logo | Name | Symbol | Decimal | Description |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ![LEND](https://etherscan.io/token/images/ethlend_28.png) | [ETHLend](https://ethlend.io) | [LEND](https://etherscan.io/token/0x80fB784B7eD66730e8b1DBd9820aFD29931aab03)  | 18 | Fully decentralized peer to peer lending on the Ethereum Blockchain.
